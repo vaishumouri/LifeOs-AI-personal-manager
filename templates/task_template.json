@@ -1,0 +1,9 @@
+{
+  "title": "Sample Task Title",
+  "description": "Clear, actionable description of what needs to be done.",
+  "priority": "Medium",
+  "status": "Pending",
+  "deadline": "2026-12-31",
+  "estimated_duration_minutes": 45,
+  "goal_id": null
+}
